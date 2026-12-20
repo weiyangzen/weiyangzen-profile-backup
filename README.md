@@ -17,3 +17,7 @@ Selected repositories:
 - [b3ehive](https://github.com/weiyangzen/b3ehive)
 
 <!-- profile-readme-refresh: 2026-05-29T07:48:00+08:00 -->
+
+## License
+
+**All Rights Reserved + No Claude Exclusion** (`LicenseRef-All-Rights-Reserved-No-Claude`) — see [`LICENSE`](LICENSE). Excludes Anthropic, PBC, Claude, Claude Code, and associated crawlers/proxies (any third-party or upstream materials remain governed by their original licenses).
